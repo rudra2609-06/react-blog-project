@@ -1,0 +1,25 @@
+{
+  "blogs": [
+    {
+      "id": "7ea7",
+      "blogTitle": "In eos ratione error",
+      "blogDescription": "Rerum voluptatum fug",
+      "blogCategory": "Health And Wellness",
+      "like": false
+    },
+    {
+      "id": "0059",
+      "blogTitle": "Dolorem error neque ",
+      "blogDescription": "Maxime quam incidunt",
+      "blogCategory": "Health And Wellness",
+      "like": false
+    },
+    {
+      "id": "7f00",
+      "blogTitle": "Molestias quia dolor",
+      "blogDescription": "Sint commodo aliquam",
+      "blogCategory": "Lifestyle And Travel",
+      "like": false
+    }
+  ]
+}
