@@ -21,5 +21,47 @@
       "blogCategory": "Lifestyle And Travel",
       "like": false
     }
+  ],
+  "users": [
+    {
+      "id": "582d",
+      "fullName": "Jonas Ellis",
+      "email": "vibopyluva@mailinator.com",
+      "password": "Pa$$w0rd!",
+      "rePassword": "Pa$$w0rd!",
+      "category": "Technology"
+    },
+    {
+      "id": "44a6",
+      "fullName": "Gillian Bruce",
+      "email": "hyxug@mailinator.com",
+      "password": "Pa$$w0rd!",
+      "rePassword": "Pa$$w0rd!",
+      "category": "Technology"
+    },
+    {
+      "id": "e801",
+      "fullName": "Sylvester Sweeney",
+      "email": "lycoqawy@mailinator.com",
+      "password": "Pa$$w0rd!",
+      "rePassword": "Pa$$w0rd!",
+      "category": "Business And Marketing"
+    },
+    {
+      "id": "46bf",
+      "fullName": "Alfreda Murray",
+      "email": "lusokeqyki@mailinator.com",
+      "password": "Pa$$w0rd!",
+      "rePassword": "Pa$$w0rd!",
+      "category": "Business And Marketing"
+    },
+    {
+      "id": "96d9",
+      "fullName": "Hamish Puckett",
+      "email": "dajyxi@mailinator.com",
+      "password": "Pa$$w0rd!",
+      "rePassword": "Pa$$w0rd!",
+      "category": "Business And Marketing"
+    }
   ]
 }
