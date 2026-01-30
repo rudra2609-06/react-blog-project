@@ -88,7 +88,7 @@ export const blogSlice = createSlice({
       state.error = {};
       const requiredFields = ["blogTitle", "blogDescription", "blogCategory"];
       requiredFields.forEach((field) => {
-        if (!action.payload[requiredFields]) {
+        if (!action.payload[field]) {
           state.error[field] = `Required ${field}`;
         }
       });
